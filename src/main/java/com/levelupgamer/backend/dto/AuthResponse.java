@@ -1,0 +1,9 @@
+package com.levelupgamer.backend.dto;
+
+public record AuthResponse(
+        String token,
+        String tipo,
+        String username,
+        String nombreCompleto,
+        String rol
+) {}
